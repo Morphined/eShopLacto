@@ -1,0 +1,950 @@
+[
+  {
+    "id": "bocconcini-vaca-tarro",
+    "name": "Bocconcini de vaca en tarro",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bola_01.jpg",
+    "variants": [
+      {
+        "label": "300g",
+        "price": 15250
+      }
+    ]
+  },
+  {
+    "id": "bocconcini-vaca-bolsa",
+    "name": "Bocconcini de vaca en bolsa",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bola_01.jpg",
+    "variants": [
+      {
+        "label": "300g",
+        "price": 13500
+      }
+    ]
+  },
+  {
+    "id": "burrata-vaca",
+    "name": "Burrata de vaca",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bola_01.jpg",
+    "variants": [
+      {
+        "label": "150g",
+        "price": 9000
+      }
+    ]
+  },
+  {
+    "id": "chedry",
+    "name": "Chedry",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bloque-2025_06.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 11500
+      },
+      {
+        "label": "500g",
+        "price": 23000
+      },
+      {
+        "label": "1kg",
+        "price": 46000
+      },
+      {
+        "label": "2,5kg",
+        "price": 115000
+      }
+    ]
+  },
+  {
+    "id": "mascarpone",
+    "name": "Mascarpone",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mascarpone_01.jpg",
+    "variants": [
+      {
+        "label": "200g",
+        "price": 14000
+      },
+      {
+        "label": "250g",
+        "price": 17000
+      }
+    ]
+  },
+  {
+    "id": "momposino",
+    "name": "Momposino",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-momposino_01.jpg",
+    "variants": [
+      {
+        "label": "225g",
+        "price": 12700
+      }
+    ]
+  },
+  {
+    "id": "mozzarella-bloque",
+    "name": "Mozzarella de vaca en bloque",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bloque-2025_06.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 9000
+      },
+      {
+        "label": "500g",
+        "price": 18000
+      },
+      {
+        "label": "1kg",
+        "price": 36000
+      },
+      {
+        "label": "2,5kg",
+        "price": 90000
+      }
+    ]
+  },
+  {
+    "id": "mozzarella-cilindro",
+    "name": "Mozzarella de vaca en cilindro",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bloque-2025_06.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 9000
+      },
+      {
+        "label": "500g",
+        "price": 18000
+      },
+      {
+        "label": "1kg",
+        "price": 36000
+      },
+      {
+        "label": "2,5kg",
+        "price": 90000
+      }
+    ]
+  },
+  {
+    "id": "mozzarella-rallada",
+    "name": "Mozzarella de vaca rallada",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bloque-2025_06.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 9500
+      },
+      {
+        "label": "500g",
+        "price": 19000
+      },
+      {
+        "label": "1kg",
+        "price": 38000
+      },
+      {
+        "label": "2,5kg",
+        "price": 95000
+      }
+    ]
+  },
+  {
+    "id": "mozzarella-tajada",
+    "name": "Mozzarella de vaca tajada",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bloque-2025_06.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 9500
+      },
+      {
+        "label": "500g",
+        "price": 19000
+      },
+      {
+        "label": "1kg",
+        "price": 38000
+      },
+      {
+        "label": "2,5kg",
+        "price": 95000
+      }
+    ]
+  },
+  {
+    "id": "ovoline-mozzarella",
+    "name": "Ovoline de mozzarella de vaca",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bola_01.jpg",
+    "variants": [
+      {
+        "label": "125g",
+        "price": 5600
+      },
+      {
+        "label": "300g",
+        "price": 13400
+      },
+      {
+        "label": "600g",
+        "price": 26500
+      }
+    ]
+  },
+  {
+    "id": "perline-vaca",
+    "name": "Perline de vaca",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-mozzarella-bola-grande_01.jpg",
+    "variants": [
+      {
+        "label": "165g",
+        "price": 9500
+      }
+    ]
+  },
+  {
+    "id": "queso-campesino",
+    "name": "Queso campesino",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-assago-pressato-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 7000
+      },
+      {
+        "label": "500g",
+        "price": 14000
+      },
+      {
+        "label": "1kg",
+        "price": 28000
+      },
+      {
+        "label": "2,5kg",
+        "price": 70000
+      }
+    ]
+  },
+  {
+    "id": "queso-costeno",
+    "name": "Queso costeño",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": null,
+    "variants": [
+      {
+        "label": "250g",
+        "price": 7500
+      },
+      {
+        "label": "500g",
+        "price": 15000
+      },
+      {
+        "label": "1kg",
+        "price": 30000
+      },
+      {
+        "label": "2,5kg",
+        "price": 75000
+      }
+    ]
+  },
+  {
+    "id": "queso-cottage",
+    "name": "Queso Cottage",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": null,
+    "variants": [
+      {
+        "label": "500g",
+        "price": 16000
+      }
+    ]
+  },
+  {
+    "id": "queso-para-asar",
+    "name": "Queso para asar",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": null,
+    "variants": [
+      {
+        "label": "250g",
+        "price": 10000
+      },
+      {
+        "label": "500g",
+        "price": 20000
+      },
+      {
+        "label": "1kg",
+        "price": 40000
+      },
+      {
+        "label": "2,5kg",
+        "price": 100000
+      }
+    ]
+  },
+  {
+    "id": "ricotta",
+    "name": "Ricotta",
+    "category": "Queso fresco",
+    "taxLabel": "Sin IVA",
+    "image": "queso-ricotta_01.jpg",
+    "variants": [
+      {
+        "label": "300g",
+        "price": 6300
+      },
+      {
+        "label": "500g",
+        "price": 11000
+      },
+      {
+        "label": "1kg",
+        "price": 21000
+      }
+    ]
+  },
+  {
+    "id": "assago",
+    "name": "Assago",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-assago-pressato-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 18000
+      },
+      {
+        "label": "500g",
+        "price": 35200
+      },
+      {
+        "label": "1kg",
+        "price": 70000
+      },
+      {
+        "label": "2,5kg",
+        "price": 175000
+      }
+    ]
+  },
+  {
+    "id": "assago-pimienta",
+    "name": "Assago con pimienta",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-assago-pressato-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 18500
+      },
+      {
+        "label": "500g",
+        "price": 36000
+      },
+      {
+        "label": "1kg",
+        "price": 72000
+      },
+      {
+        "label": "2,5kg",
+        "price": 182000
+      }
+    ]
+  },
+  {
+    "id": "brie",
+    "name": "Brie",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-brie_01.jpg",
+    "variants": [
+      {
+        "label": "165g",
+        "price": 13200
+      },
+      {
+        "label": "1kg",
+        "price": 58500
+      }
+    ]
+  },
+  {
+    "id": "caciocavallo-ahumado",
+    "name": "Caciocavallo Ahumado",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-caciocavallo-ahumado_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 14700
+      },
+      {
+        "label": "500g",
+        "price": 30000
+      },
+      {
+        "label": "1kg",
+        "price": 59000
+      },
+      {
+        "label": "2,5kg",
+        "price": 147000
+      }
+    ]
+  },
+  {
+    "id": "caciocavallo-natural",
+    "name": "Caciocavallo Natural",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-caciocavallo-natural_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 13500
+      },
+      {
+        "label": "500g",
+        "price": 27000
+      },
+      {
+        "label": "1kg",
+        "price": 54000
+      },
+      {
+        "label": "2,5kg",
+        "price": 135000
+      }
+    ]
+  },
+  {
+    "id": "caciotta-romana",
+    "name": "Caciotta Romana",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": null,
+    "variants": [
+      {
+        "label": "250g",
+        "price": 14700
+      },
+      {
+        "label": "500g",
+        "price": 29500
+      },
+      {
+        "label": "1kg",
+        "price": 59000
+      },
+      {
+        "label": "2,5kg",
+        "price": 147000
+      }
+    ]
+  },
+  {
+    "id": "caciotta-toscana",
+    "name": "Caciotta Toscana",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-caciotta-toscana_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 17800
+      },
+      {
+        "label": "500g",
+        "price": 35500
+      },
+      {
+        "label": "1kg",
+        "price": 71000
+      },
+      {
+        "label": "2,5kg",
+        "price": 177000
+      }
+    ]
+  },
+  {
+    "id": "caciotta-toscana-aceitunas",
+    "name": "Caciotta Toscana con aceitunas",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-caciotta-toscana-con-aceituna-torta_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 20000
+      },
+      {
+        "label": "500g",
+        "price": 39500
+      },
+      {
+        "label": "1kg",
+        "price": 79000
+      },
+      {
+        "label": "2,5kg",
+        "price": 197000
+      }
+    ]
+  },
+  {
+    "id": "caciotta-toscana-peperoncino",
+    "name": "Caciotta Toscana con peperoncino",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-caciotta-toscana-con-peperoncino-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 18500
+      },
+      {
+        "label": "500g",
+        "price": 36000
+      },
+      {
+        "label": "1kg",
+        "price": 72000
+      },
+      {
+        "label": "2,5kg",
+        "price": 182000
+      }
+    ]
+  },
+  {
+    "id": "gorgonzola",
+    "name": "Gorgonzola",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-gorgonzola_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 15000
+      },
+      {
+        "label": "500g",
+        "price": 30000
+      },
+      {
+        "label": "1kg",
+        "price": 60000
+      },
+      {
+        "label": "2,5kg",
+        "price": 150000
+      }
+    ]
+  },
+  {
+    "id": "gouda-stelare-parafinado",
+    "name": "Gouda Stelare parafinado",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-gouda-stellare-parafinado_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 17000
+      },
+      {
+        "label": "300g",
+        "price": 20300
+      },
+      {
+        "label": "500g",
+        "price": 34000
+      },
+      {
+        "label": "1kg",
+        "price": 63000
+      },
+      {
+        "label": "2,5kg",
+        "price": 157000
+      }
+    ]
+  },
+  {
+    "id": "gouda-stelare-sin-parafina",
+    "name": "Gouda Stelare sin parafina",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-gouda-stellare-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 16400
+      },
+      {
+        "label": "300g",
+        "price": 18700
+      },
+      {
+        "label": "500g",
+        "price": 32500
+      },
+      {
+        "label": "1kg",
+        "price": 62000
+      },
+      {
+        "label": "2,5kg",
+        "price": 152000
+      }
+    ]
+  },
+  {
+    "id": "parmesano-cuna",
+    "name": "Parmesano cuna o torta",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-parmesano-cuna_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 24000
+      },
+      {
+        "label": "500g",
+        "price": 48000
+      },
+      {
+        "label": "1kg",
+        "price": 96000
+      },
+      {
+        "label": "2,5kg",
+        "price": 240000
+      }
+    ]
+  },
+  {
+    "id": "parmesano-rallado",
+    "name": "Parmesano rallado",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-parmesano-rallado_01.jpg",
+    "variants": [
+      {
+        "label": "100g",
+        "price": 9000
+      },
+      {
+        "label": "250g",
+        "price": 22000
+      },
+      {
+        "label": "500g",
+        "price": 44000
+      },
+      {
+        "label": "1kg",
+        "price": 87500
+      },
+      {
+        "label": "2,5kg",
+        "price": 218000
+      }
+    ]
+  },
+  {
+    "id": "provoletta-ahumada",
+    "name": "Provoletta Ahumada",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-provoleta_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 14700
+      },
+      {
+        "label": "500g",
+        "price": 30000
+      },
+      {
+        "label": "1kg",
+        "price": 59000
+      },
+      {
+        "label": "2,5kg",
+        "price": 147000
+      }
+    ]
+  },
+  {
+    "id": "provoletta-natural",
+    "name": "Provoletta Natural",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-provoleta_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 13500
+      },
+      {
+        "label": "500g",
+        "price": 27000
+      },
+      {
+        "label": "1kg",
+        "price": 54000
+      },
+      {
+        "label": "2,5kg",
+        "price": 135000
+      }
+    ]
+  },
+  {
+    "id": "talpeggio",
+    "name": "Talpeggio",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-talpeggio_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 19000
+      },
+      {
+        "label": "500g",
+        "price": 38000
+      },
+      {
+        "label": "1kg",
+        "price": 75000
+      },
+      {
+        "label": "2,5kg",
+        "price": 189000
+      }
+    ]
+  },
+  {
+    "id": "tilsit-ahumado",
+    "name": "Tilsit Ahumado",
+    "category": "Queso madurado",
+    "taxLabel": "IVA incluido",
+    "image": "queso-tilsit_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 12700
+      },
+      {
+        "label": "500g",
+        "price": 25300
+      },
+      {
+        "label": "1kg",
+        "price": 50600
+      },
+      {
+        "label": "2,5kg",
+        "price": 126500
+      }
+    ]
+  },
+  {
+    "id": "crema-de-leche",
+    "name": "Crema de leche",
+    "category": "Lácteos",
+    "taxLabel": "Sin IVA",
+    "image": "crema-de-leche_01.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 4500
+      },
+      {
+        "label": "500g",
+        "price": 9000
+      },
+      {
+        "label": "1kg",
+        "price": 18000
+      },
+      {
+        "label": "2,5kg",
+        "price": 45000
+      }
+    ]
+  },
+  {
+    "id": "mantequilla",
+    "name": "Mantequilla",
+    "category": "Lácteos",
+    "taxLabel": "IVA incluido",
+    "image": "mantequilla.jpg",
+    "variants": [
+      {
+        "label": "250g",
+        "price": 9000
+      },
+      {
+        "label": "500g",
+        "price": 18000
+      },
+      {
+        "label": "1kg",
+        "price": 36000
+      },
+      {
+        "label": "2,5kg",
+        "price": 90000
+      }
+    ]
+  },
+  {
+    "id": "yogurt-fresa",
+    "name": "Yogurt sabor fresa con probióticos",
+    "category": "Yogurt",
+    "taxLabel": "Sin IVA",
+    "image": "yogurt-de-fresa_01.jpg",
+    "variants": [
+      {
+        "label": "1L",
+        "price": 14500
+      },
+      {
+        "label": "4L",
+        "price": 36000
+      }
+    ]
+  },
+  {
+    "id": "yogurt-melocoton",
+    "name": "Yogurt sabor melocotón con probióticos",
+    "category": "Yogurt",
+    "taxLabel": "Sin IVA",
+    "image": "yogurt-de-melocoton_01.jpg",
+    "variants": [
+      {
+        "label": "1L",
+        "price": 14500
+      },
+      {
+        "label": "4L",
+        "price": 36000
+      }
+    ]
+  },
+  {
+    "id": "yogurt-mora",
+    "name": "Yogurt sabor mora con probióticos",
+    "category": "Yogurt",
+    "taxLabel": "Sin IVA",
+    "image": "yogurt-de-mora_01.jpg",
+    "variants": [
+      {
+        "label": "1L",
+        "price": 14500
+      },
+      {
+        "label": "4L",
+        "price": 36000
+      }
+    ]
+  },
+  {
+    "id": "yogurt-natural",
+    "name": "Yogurt sabor natural con probióticos",
+    "category": "Yogurt",
+    "taxLabel": "Sin IVA",
+    "image": "yogurt-natural_01.jpg",
+    "variants": [
+      {
+        "label": "1L",
+        "price": 14500
+      },
+      {
+        "label": "4L",
+        "price": 36000
+      }
+    ]
+  },
+  {
+    "id": "probiotico-perro",
+    "name": "Probióticos para perro",
+    "category": "Probióticos",
+    "taxLabel": "IVA incluido",
+    "image": "probioticos/probiotico-perro.jpg",
+    "variants": [
+      {
+        "label": "Caja x 10 sobres",
+        "price": 50000
+      }
+    ]
+  },
+  {
+    "id": "probiotico-gato",
+    "name": "Probióticos para gato",
+    "category": "Probióticos",
+    "taxLabel": "IVA incluido",
+    "image": "probioticos/probiotico-gato.jpg",
+    "variants": [
+      {
+        "label": "Caja x 10 sobres",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "id": "probiotico-humano",
+    "name": "Probióticos para humano",
+    "category": "Probióticos",
+    "taxLabel": "IVA incluido",
+    "image": "probioticos/probiotico-humano.jpg",
+    "variants": [
+      {
+        "label": "L. Acidophilus + B. Bifidum",
+        "price": 120000
+      }
+    ]
+  }
+]

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pedidos Lactolife</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="./public/favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="admin-orders-page">
+    <!-- Modal de autenticación admin -->
+    <dialog id="adminLoginModal" class="modal-overlay">
+      <div class="modal-box" style="max-width:360px">
+        <h2 style="margin-top:0">Acceso al panel</h2>
+        <p id="adminLoginError" class="form-error" hidden></p>
+        <form id="adminLoginForm" autocomplete="off">
+          <label class="form-label">
+            Contraseña
+            <input id="adminPasswordInput" type="password" class="form-input" required autocomplete="current-password" />
+          </label>
+          <button type="submit" class="btn-primary" style="width:100%;margin-top:1rem" id="adminLoginBtn">Ingresar</button>
+        </form>
+      </div>
+    </dialog>
+
+    <header class="site-header">
+      <div class="top-strip">
+        <a href="./index.html">Volver a la tienda</a>
+        <span>Panel privado de pedidos</span>
+      </div>
+      <div class="header-main">
+        <a class="brand" href="./index.html" aria-label="Lactolife tienda">
+          <img src="./public/images/brand/logo.png" alt="Lactolife" />
+        </a>
+        <nav class="nav-actions" aria-label="Acciones">
+          <button class="account-button" id="refreshOrders" type="button">Actualizar</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="orders-admin">
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">Operación</p>
+          <h1>Pedidos recibidos</h1>
+        </div>
+        <p id="ordersStatus" class="catalog-count">Cargando...</p>
+      </section>
+
+      <section class="orders-tools" aria-label="Herramientas de pedidos">
+        <label>
+          Buscar
+          <input id="ordersSearch" type="search" placeholder="Pedido, cliente, correo o documento" />
+        </label>
+        <label>
+          Estado
+          <select id="ordersStatusFilter">
+            <option value="all">Todos</option>
+            <option value="pending_payment">Pendiente de pago</option>
+            <option value="paid">Pagado</option>
+            <option value="preparing">Preparando</option>
+            <option value="sent">Enviado</option>
+            <option value="cancelled">Cancelado</option>
+          </select>
+        </label>
+        <label>
+          Notificacion
+          <select id="ordersNotificationFilter">
+            <option value="all">Todas</option>
+            <option value="sent">Enviadas</option>
+            <option value="pending">Pendientes</option>
+            <option value="failed">Fallidas</option>
+            <option value="skipped">Omitidas</option>
+          </select>
+        </label>
+        <button class="account-button" id="exportOrders" type="button">Exportar CSV</button>
+      </section>
+
+      <section class="orders-kpis" aria-label="Resumen de pedidos">
+        <article>
+          <span>Pedidos</span>
+          <strong id="ordersKpiCount">0</strong>
+        </article>
+        <article>
+          <span>Total vendido</span>
+          <strong id="ordersKpiTotal">$0</strong>
+        </article>
+        <article>
+          <span>Ticket promedio</span>
+          <strong id="ordersKpiAverage">$0</strong>
+        </article>
+      </section>
+
+      <section class="orders-table-wrap">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Pedido</th>
+              <th>Fecha</th>
+              <th>Cliente</th>
+              <th>Total</th>
+              <th>Estado</th>
+              <th>Pago</th>
+              <th>Correo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="ordersBody"></tbody>
+        </table>
+      </section>
+
+      <nav class="orders-pagination" id="ordersPagination" aria-label="Paginación de pedidos" hidden></nav>
+      <section class="order-detail" id="orderDetail" hidden></section>
+    </main>
+
+    <script src="./pedidos.js"></script>
+  </body>
+</html>

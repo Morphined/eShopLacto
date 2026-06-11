@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mi cuenta – Lactolife</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="./public/favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-main">
+        <a class="brand" href="./index.html" aria-label="Lactolife tienda">
+          <img src="./public/images/brand/logo.png" alt="Lactolife" />
+        </a>
+        <nav class="nav-actions" aria-label="Cuenta">
+          <a class="account-button" href="./index.html">Volver a la tienda</a>
+          <button class="account-button logout-button" id="logoutBtn" type="button">Salir</button>
+        </nav>
+      </div>
+    </header>
+
+    <main style="max-width:720px;margin:0 auto;padding:32px 20px 80px">
+
+      <section class="section-heading" style="margin-bottom:32px">
+        <div>
+          <p class="eyebrow">Mi cuenta</p>
+          <h1 id="accountTitle">Cargando…</h1>
+          <p id="accountEmail" style="color:var(--text-muted,#666);margin:4px 0 0;font-size:.95rem"></p>
+        </div>
+      </section>
+
+      <!-- Mis datos -->
+      <section style="margin-bottom:48px">
+        <h2 style="color:var(--brand-blue,#1a5fa8);font-size:1.15rem;margin:0 0 20px">Mis datos de entrega y facturación</h2>
+        <form id="datosForm">
+          <div class="account-grid">
+            <label>Tipo de cliente
+              <select name="customerType" required>
+                <option value="">Seleccionar</option>
+                <option>Persona natural</option>
+                <option>Empresa</option>
+              </select>
+            </label>
+            <label>Nombre completo o razón social
+              <input name="fullName" required autocomplete="name" />
+            </label>
+            <label>Tipo de identificación
+              <select name="idType" required>
+                <option value="">Seleccionar</option>
+                <option>Cédula de ciudadanía</option>
+                <option>Cédula de extranjería</option>
+                <option>NIT</option>
+                <option>Pasaporte</option>
+              </select>
+            </label>
+            <label>Número de identificación
+              <input name="idNumber" required />
+            </label>
+            <label>Teléfono de contacto
+              <input name="phone" type="tel" required autocomplete="tel" />
+            </label>
+            <label class="full">Dirección completa
+              <input name="address" required autocomplete="street-address"
+                placeholder="Dirección, barrio, torre/apto, indicaciones" />
+            </label>
+            <label>Ciudad o zona
+              <select name="cityZone" required>
+                <option value="">Seleccionar</option>
+                <option>Bogotá</option>
+                <option>Chía</option>
+                <option>Cajicá</option>
+                <option>Sopó</option>
+                <option>Briceño</option>
+                <option>Tocancipá</option>
+              </select>
+            </label>
+            <label>Sede / punto de entrega
+              <input name="branch" placeholder="Opcional" />
+            </label>
+          </div>
+          <p class="form-note order-status" id="datosStatus" aria-live="polite" style="margin:12px 0"></p>
+          <button class="checkout-button" type="submit" style="margin-top:8px">Actualizar datos</button>
+        </form>
+      </section>
+
+      <!-- Mis pedidos -->
+      <section style="margin-bottom:48px">
+        <h2 style="color:var(--brand-blue,#1a5fa8);font-size:1.15rem;margin:0 0 20px">Mis pedidos</h2>
+        <div id="misOrdenesStatus" style="color:#666;font-size:.9rem;margin:0 0 12px"></div>
+        <div id="misOrdenesList"></div>
+      </section>
+
+      <!-- Cambiar contraseña -->
+      <section style="margin-bottom:48px">
+        <h2 style="color:var(--brand-blue,#1a5fa8);font-size:1.15rem;margin:0 0 8px">Cambiar contraseña</h2>
+        <p style="color:#666;font-size:.9rem;margin:0 0 20px">
+          Te enviaremos un código de 6 dígitos a tu correo registrado. Tienes 15 minutos para usarlo.
+        </p>
+
+        <!-- Paso 1: solicitar código -->
+        <div id="pwStep1">
+          <button class="account-button" type="button" id="sendCodeBtn">Enviar código al correo</button>
+          <p class="form-note order-status" id="sendCodeStatus" aria-live="polite" style="margin:10px 0"></p>
+        </div>
+
+        <!-- Paso 2: ingresar código + nueva contraseña -->
+        <form id="pwStep2" hidden style="margin-top:16px">
+          <div class="account-grid">
+            <label class="full">Código recibido por correo
+              <input id="codeInput" name="code" type="text" inputmode="numeric"
+                pattern="[0-9]{6}" maxlength="6" placeholder="123456" required autocomplete="one-time-code" />
+            </label>
+            <label>Nueva contraseña
+              <input name="newPassword" type="password" required minlength="8" autocomplete="new-password" />
+            </label>
+            <label>Confirmar nueva contraseña
+              <input name="confirmPassword" type="password" required minlength="8" autocomplete="new-password" />
+            </label>
+          </div>
+          <p class="form-note order-status" id="pwStatus" aria-live="polite" style="margin:12px 0"></p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+            <button class="checkout-button" type="submit">Cambiar contraseña</button>
+            <button class="register-button" type="button" id="cancelPwBtn">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <script src="./cuenta.js"></script>
+  </body>
+</html>

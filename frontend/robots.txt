@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /cuenta.html
+Disallow: /pedidos.html
+Disallow: /stats/
+
+Sitemap: https://tienda.lactolife.com/sitemap.xml
